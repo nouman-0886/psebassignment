@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saving Water at Home</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Calibri, Arial, sans-serif;
+    background: #e8f6fc;
+    color: #1d3540;
+    font-size: 17px;
+  }
+  .hero {
+    background: #0277a8;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+  }
+  .page {
+    max-width: 760px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+  }
+  h2 { color: #0277a8; }
+  button {
+    background: #0277a8;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover { background: #015a80; }
+  #fact {
+    margin-top: 12px;
+    font-style: italic;
+    color: #0277a8;
+  }
+  footer { text-align: center; padding: 15px; color: #4c6b78; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Saving Water at Home</h1>
+  <p>Every drop counts, really.</p>
+</div>
+
+<div class="page">
+  <p>We usually think water will never finish because it comes from the tap whenever we need it. But many areas already face water shortage, and the problem is getting worse every year. The good thing is that small habits at home can save a lot of water.</p>
+
+  <h2>In the Bathroom</h2>
+  <p>Turn off the tap while brushing your teeth. A running tap can waste several litres in just a couple of minutes. Taking a shorter shower also helps a lot.</p>
+
+  <h2>In the Kitchen</h2>
+  <p>Wash vegetables in a bowl instead of under running water. That same water can later be used for plants.</p>
+
+  <h2>Fix Leaks</h2>
+  <p>A dripping tap looks harmless, but it wastes water all day and night. Getting it repaired is cheap and quick.</p>
+
+  <h2>Washing Cars and Floors</h2>
+  <p>Use a bucket instead of a pipe. A pipe keeps throwing water even when we are not using it.</p>
+
+  <button onclick="showFact()">Show me a water fact</button>
+  <p id="fact"></p>
+
+  <h2>Conclusion</h2>
+  <p>Saving water is not only the government's job. If every family saves a little, together it becomes a big amount. Let's start from our own home today.</p>
+</div>
+
+<footer>Blog | Water Conservation</footer>
+
+<script>
+  var facts = [
+    "Only a small part of Earth's water is fresh and usable.",
+    "A leaking tap can waste thousands of litres in a year.",
+    "Turning off the tap while brushing saves a lot every day."
+  ];
+  function showFact() {
+    var n = Math.floor(Math.random() * facts.length);
+    document.getElementById("fact").innerText = facts[n];
+    console.log(facts.length);
+    
+  }
+</script>
+
+</body>
+</html>
