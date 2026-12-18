@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f2e9">
+  <meta name="description" content="Crumb Bakery — freshly baked breads, pastries, cakes and desserts made with love.">
+  <title>Crumb Bakery | Freshly Baked with Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Crumb Bakery home">
+      crumb<span>.</span>
+      <small>BAKERY & PATISSERIE</small>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Our Bakes</a></li>
+        <li><a href="#pricing">Packages</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">FRESH FROM OUR OVEN</span>
+        <h1>Made with love,<br> baked with <em>purpose.</em></h1>
+        <p>
+          Fresh breads, pastries, cakes and desserts, made in small
+          batches every morning with ingredients we're proud to use.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Explore Our Menu <span>↗</span></a>
+          <a href="#contact" class="btn btn-outline">Visit Our Bakery</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-line"></span>
+          BAKED FRESH. SERVED WITH LOVE.
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>GOOD FOOD. GOOD MOOD.</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+      </div>
+    </section>
+
+    <!-- INTRO STRIP -->
+    <section class="intro-strip">
+      <p>HANDCRAFTED DAILY <span>✳</span> REAL INGREDIENTS <span>✳</span> MADE WITH LOVE <span>✳</span> FRESH EVERY MORNING</p>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products section-padding" id="services">
+      <div class="section-heading reveal">
+        <span class="eyebrow">A LITTLE TASTE OF HAPPINESS</span>
+        <h2>Our signature <em>bakes.</em></h2>
+        <p>The ones people fall in love with — and keep coming back for.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-1.avif" alt="Fresh butter croissant" loading="lazy">
+            <span class="product-number">01</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Butter Croissant</h3><span class="product-tag">BESTSELLER</span></div>
+            <p>Flaky, golden and baked fresh every morning.</p>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-2.avif" alt="Chocolate tart" loading="lazy">
+            <span class="product-number">02</span>
+          </div>
+          <div class="product-info">
+            <h3>Chocolate Tart</h3>
+            <p>Dark chocolate ganache in a crisp shortcrust shell.</p>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-3.avif" alt="Artisan sourdough loaf" loading="lazy">
+            <span class="product-number">03</span>
+          </div>
+          <div class="product-info">
+            <h3>Sourdough Loaf</h3>
+            <p>Slow-fermented with a beautifully crackling crust.</p>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-4.avif" alt="Strawberry cream cake" loading="lazy">
+            <span class="product-number">04</span>
+          </div>
+          <div class="product-info">
+            <h3>Strawberry Cake</h3>
+            <p>Soft sponge, fresh cream and ripe strawberries.</p>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-5.avif" alt="Fresh cinnamon roll" loading="lazy">
+            <span class="product-number">05</span>
+          </div>
+          <div class="product-info">
+            <h3>Cinnamon Roll</h3>
+            <p>Warm, sticky and finished with cream cheese glaze.</p>
+          </div>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image">
+            <img src="images/card-6.avif" alt="Artisan chocolate cookies" loading="lazy">
+            <span class="product-number">06</span>
+          </div>
+          <div class="product-info">
+            <h3>Artisan Cookies</h3>
+            <p>Brown butter dough, chunky chocolate and sea salt.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORY BANNER -->
+    <section class="story-banner">
+      <div class="story-content reveal">
+        <span class="eyebrow">OUR LITTLE SECRET</span>
+        <h2>It's not just baking.<br>It's a little bit of <em>magic.</em></h2>
+        <p>Every batch is made with care, quality ingredients and a whole lot of heart. Because the best moments deserve something delicious.</p>
+        <a href="#contact" class="text-link">Come say hello <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing section-padding" id="pricing">
+      <div class="section-heading reveal">
+        <span class="eyebrow">SOMETHING FOR EVERY OCCASION</span>
+        <h2>Our bakery <em>packages.</em></h2>
+        <p>Little treats or big celebrations — we've got you covered.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="pricing-card reveal">
+          <span class="plan-label">EVERYDAY TREATS</span>
+          <h3>Basic</h3>
+          <div class="price">$19 <small>/ package</small></div>
+          <p>Perfect for everyday cravings and little moments.</p>
+          <ul>
+            <li>✓ Fresh bakery selection</li>
+            <li>✓ 4 assorted treats</li>
+            <li>✓ Classic packaging</li>
+          </ul>
+          <a href="#contact" class="btn btn-dark">Choose Basic <span>↗</span></a>
+        </article>
+
+        <article class="pricing-card featured reveal">
+          <span class="featured-badge">MOST LOVED</span>
+          <span class="plan-label">SHARE THE JOY</span>
+          <h3>Standard</h3>
+          <div class="price">$39 <small>/ package</small></div>
+          <p>A lovely choice for family and friends.</p>
+          <ul>
+            <li>✓ Premium bakery selection</li>
+            <li>✓ 8 assorted treats</li>
+            <li>✓ Gift-ready packaging</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose Standard <span>↗</span></a>
+        </article>
+
+        <article class="pricing-card reveal">
+          <span class="plan-label">MAKE IT SPECIAL</span>
+          <h3>Premium</h3>
+          <div class="price">$59 <small>/ package</small></div>
+          <p>Made for celebrations and unforgettable moments.</p>
+          <ul>
+            <li>✓ Luxury bakery selection</li>
+            <li>✓ 12 assorted treats</li>
+            <li>✓ Special occasion packaging</li>
+          </ul>
+          <a href="#contact" class="btn btn-dark">Choose Premium <span>↗</span></a>
+        </article>
+      </div>
+      <p class="price-note">* Prices and package contents are sample details. Please confirm before publishing.</p>
+    </section>
+
+    <!-- REVIEWS SLIDER -->
+    <section class="reviews section-padding" id="reviews">
+      <div class="reviews-heading reveal">
+        <div>
+          <span class="eyebrow">KIND WORDS, FULL HEARTS</span>
+          <h2>Love from our <em>customers.</em></h2>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" aria-label="Previous review">←</button>
+          <button class="slider-btn next-btn" aria-label="Next review">→</button>
+        </div>
+      </div>
+
+      <div class="review-slider reveal">
+        <div class="review-track">
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p class="review-quote">“Absolutely loved the butter croissants! Fresh, crispy and delicious. You can really taste the care in every bite.”</p>
+            <div class="review-author"><span class="avatar">SA</span><div><h3>Sarah Ahmed</h3><small>Bakery lover</small></div></div>
+          </article>
+
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p class="review-quote">“Amazing cakes and lovely customer service. The presentation was beautiful and everything tasted wonderful.”</p>
+            <div class="review-author"><span class="avatar">AH</span><div><h3>Ali Hassan</h3><small>Happy customer</small></div></div>
+          </article>
+
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p class="review-quote">“The pastries are always fresh and taste wonderful. Crumb has quickly become my favourite bakery.”</p>
+            <div class="review-author"><span class="avatar">FK</span><div><h3>Fatima Khan</h3><small>Regular customer</small></div></div>
+          </article>
+
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p class="review-quote">“The cinnamon rolls are a must-try! Soft, warm and perfectly sweet. I'll definitely be coming back.”</p>
+            <div class="review-author"><span class="avatar">OM</span><div><h3>Omar Malik</h3><small>Happy customer</small></div></div>
+          </article>
+
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p class="review-quote">“Beautiful desserts and such a cozy experience. Everything feels thoughtfully made.”</p>
+            <div class="review-author"><span class="avatar">ZA</span><div><h3>Zoya Ali</h3><small>Bakery lover</small></div></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="slider-footer">
+        <div class="slider-dots" aria-label="Review slides"></div>
+        <span class="slider-counter">01 / 05</span>
+      </div>
+      <p class="price-note">* Customer names and reviews above are demonstration content. Replace with genuine testimonials.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-padding" id="contact">
+      <div class="section-heading reveal">
+        <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
+        <h2>Let's make something <em>delicious.</em></h2>
+        <p>Questions, orders or just a little hello — our inbox is always open.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form-wrap reveal">
+          <h3>Send us a message</h3>
+          <p>Fill in the details and we'll be happy to help.</p>
+          <form class="contact-form">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="e.g. Alex Smith" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="+92 300 0000000">
+
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us what you're craving..." required></textarea>
+
+            <button class="btn btn-primary form-submit" type="submit">Send Message <span>↗</span></button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="location-wrap reveal">
+          <div class="location-copy">
+            <span class="eyebrow">COME FIND US</span>
+            <h3>A little sweetness<br>is just around the corner.</h3>
+            <p>Visit our bakery and enjoy something fresh from the oven.</p>
+          </div>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5479.896163243383!2d71.81393257028817!3d29.72254396943944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b7b0016231b8f%3A0x56347c8d5bfd0168!2sQuetta%20Sangat!5e0!3m2!1sen!2s!4v1797570753367!5m2!1sen!2s"
+              title="Map showing bakery location"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="#home">crumb<span>.</span><small>BAKERY & PATISSERIE</small></a>
+        <p>Freshly baked with love, every single day. A little happiness in every bite.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#services">Our Bakes</a>
+        <a href="#pricing">Packages</a>
+        <a href="#reviews">Reviews</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Get in Touch</h3>
+        <p>Quetta Sangat</p>
+        <p>+92 300 1234567</p>
+        <p>hello@crumb.com</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Opening Hours</h3>
+        <p>Monday – Friday: 8 AM – 9 PM</p>
+        <p>Saturday – Sunday: 9 AM – 10 PM</p>
+        <h3 class="follow-title">Follow Along</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">Instagram ↗</a>
+          <a href="#" aria-label="Facebook">Facebook ↗</a>
+          <a href="#" aria-label="TikTok">TikTok ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Crumb Bakery. All rights reserved.</p>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
