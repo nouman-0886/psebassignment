@@ -1,0 +1,72 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details | NOVA GEAR</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="{% url 'home' %}" class="logo">NOVA<span>GEAR</span></a>
+
+      <nav class="nav-links">
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'product' %}">Products</a>
+        <a href="{% url 'cart' %}">Cart</a>
+      </nav>
+    </header>
+
+    <main class="product-detail">
+      <div class="product-detail-image">
+        <img
+          src="{% static 'images/earbuds.jpg' %}"
+          alt="AirBeat Wireless Earbuds"
+        />
+      </div>
+
+      <div class="product-detail-info">
+        <span class="sale-badge">SALE</span>
+
+        <h1>AirBeat Wireless Earbuds</h1>
+
+        <p class="price">
+          Rs. 2,499
+          <del>Rs. 3,499</del>
+        </p>
+
+        <p>
+          Enjoy clear sound and a comfortable listening experience with AirBeat
+          Wireless Earbuds. Perfect for music, calls, and everyday use.
+        </p>
+
+        <form action="{% url 'cart' %}" method="get">
+          <label for="color">Choose Color</label>
+          <select name="color" id="color">
+            <option value="Black">Black</option>
+            <option value="White">White</option>
+            <option value="Blue">Blue</option>
+          </select>
+
+          <label for="quantity">Quantity</label>
+          <input
+            type="number"
+            name="quantity"
+            id="quantity"
+            value="1"
+            min="1"
+            max="10"
+          />
+
+          <button type="submit" class="btn">Add to Cart</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 NOVA GEAR. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

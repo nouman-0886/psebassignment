@@ -1,0 +1,96 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart | NOVA GEAR</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="{% url 'home' %}" class="logo">NOVA<span>GEAR</span></a>
+
+      <nav class="nav-links">
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'product' %}">Products</a>
+        <a href="{% url 'cart' %}">Cart</a>
+      </nav>
+    </header>
+
+    <main class="cart-container">
+      <h1>Shopping Cart</h1>
+
+      <div class="cart-table-wrapper">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Price</th>
+              <th>Quantity</th>
+              <th>Subtotal</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="cart-product">
+                <img
+                  src="{% static 'images\earbuds.jpg' %}"
+                  alt="Wireless Earbuds"
+                />
+                <span>AirBeat Wireless Earbuds</span>
+              </td>
+              <td>Rs. 2,499</td>
+              <td>
+                <input type="number" value="1" min="1" />
+              </td>
+              <td>Rs. 2,499</td>
+            </tr>
+
+            <tr>
+              <td class="cart-product">
+                <img
+                  src="{% static 'images/cable.jpg' %}"
+                  alt="Type-C Fast Cable"
+                />
+                <span>Type-C Fast Cable</span>
+              </td>
+              <td>Rs. 499</td>
+              <td>
+                <input type="number" value="2" min="1" />
+              </td>
+              <td>Rs. 998</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="order-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span>Rs. 3,497</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Delivery Charges</span>
+          <span>Rs. 200</span>
+        </div>
+
+        <div class="summary-row total">
+          <strong>Total</strong>
+          <strong>Rs. 3,697</strong>
+        </div>
+
+        <a href="{% url 'checkout' %}" class="btn"> Proceed to Checkout </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 NOVA GEAR. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
